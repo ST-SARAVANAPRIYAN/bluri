@@ -1,0 +1,1 @@
+SUBSYSTEM=="power_supply", ATTR{online}=="*", RUN+="/usr/bin/systemctl --user -M 1000 start niri-blur-sync.service"

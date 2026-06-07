@@ -1,0 +1,11 @@
+[Unit]
+Description=Periodically sync Niri blur settings
+
+[Timer]
+OnBootSec=15s
+OnUnitActiveSec=60s
+AccuracySec=1s
+Unit=niri-blur-sync.service
+
+[Install]
+WantedBy=timers.target
